@@ -1,0 +1,23 @@
+{
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "RipomDL"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "description": "Send links and downloads from Chrome to RipomDL, the personal download manager.",
+  "host_permissions": [
+    "http://*/*",
+    "https://*/*"
+  ],
+  "manifest_version": 3,
+  "name": "RipomDL \u2014 Download with RipomDL",
+  "permissions": [
+    "downloads",
+    "contextMenus",
+    "activeTab",
+    "storage"
+  ],
+  "version": "1.0.0"
+}
